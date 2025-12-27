@@ -1,0 +1,11 @@
+header {
+  background: #003366;
+  color: red;
+  padding: 15px;
+}
+
+nav a {
+  color: yellow;
+  margin: 10px;
+  text-decoration: none;
+}

@@ -1,0 +1,24 @@
+.feature-wrapper {
+  overflow-x: auto;
+  white-space: nowrap;
+  scroll-behavior: smooth;
+}
+
+.feature-track {
+  display: flex;
+  gap: 20px;
+}
+
+.feature-item img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.carousel-item img {
+  height: 400px; /* adjust as needed */
+  object-fit: cover; /* keeps image looking good */
+}
+.carousel-item img {
+  height: 300px;
+}
